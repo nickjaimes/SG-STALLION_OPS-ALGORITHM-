@@ -182,3 +182,15 @@ Benefits Across Domains:
 · Resilient Design: Can be handled firmly but requires expertise
 
 This framework creates systems that are powerful, vigilant, and high-performing, but also require skilled management - exactly like handling a magnificent stallion. The biological metaphor provides intuitive understanding of complex system behaviors while maintaining robust operational principles.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. SECURITY DOMAIN - Advanced Implementation  Territorial Defense Algorithm (TDA)`
+2. `2. OPERATIONS DOMAIN - Performance Engine  Energy Management System`
+3. `3. MAINTENANCE DOMAIN - Predictive Care  Expert Handler Validation System`
+4. `4. OPTIMIZATION DOMAIN - Genetic Excellence  Selective Breeding Algorithm`
+5. `Core Biological-to-Technical Translation Matrix  Neural Foundation: The Stallion Brain Architecture`
+6. `Deep Dive: Stallion-Inspired System Architecture  SAFEWAY GUARDIAN - Trust in Every Protocol`
+7. `Cross-Domain Intelligence Core  Instinct Engine - Fast Pattern Recognition`
